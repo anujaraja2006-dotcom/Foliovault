@@ -1,0 +1,6 @@
+{
+  "name": "FolioVault",
+  "description": "A modern photo and PDF file manager for uploading, custom naming, organizing, searching, and previewing your visual and document library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
